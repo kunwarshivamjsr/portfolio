@@ -6,7 +6,10 @@ export function Hero() {
     <section className="hero" id="top">
       <div className="hero-copy">
         <p className="kicker"><span /> Cloud computing · Software development</p>
-        <h1>Building useful things for a <em>better tomorrow.</em></h1>
+        <h1>
+          Microsoft Learn Student Ambassador<br />
+          <em>Engineering Student</em> | Full Stack Developer | Cloud Enthusiast
+        </h1>
         <p className="hero-intro">
           Hey, I’m Shivam—an engineering student from India specializing in
           cloud computing, software development and open-source communities.
